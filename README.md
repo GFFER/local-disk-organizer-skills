@@ -45,12 +45,16 @@
 
 | Skill | 给谁 | 特点 |
 |---|---|---|
-| [`本地文件整理专家`](skills/本地文件整理专家/SKILL.md) | 已经知道"我想怎么分"的人 | **定向**：自带一套完整分类法和命名规则，说一声就开始 |
-| [`全人类网盘整理`](skills/全人类网盘整理/SKILL.md) | 没想好怎么分的人 | **非定向**：AI 一层层问你——先问从哪块开始，再把第一层到第四层的方案摆出来，问几轮确认了才动手 |
+| [`本地文件整理专家`](skills/本地文件整理专家/SKILL.md) | 已经知道"我想怎么分"的人 | **定向**：自带一套完整分类法和命名规则，问得少，确认框架后说一声就开始 |
 
-两份都是中英双语，内容是同一套方法，区别只在"谁来定分类"。
+中英双语。**带视图和不带视图是同一份 skill**，开工时 AI 问你选哪种。
 
-**不在这仓库里的**：作者本人的个人版（含个人路径、个人偏好）不公开。
+**同系列的另外两份**
+
+| 仓库 | 给谁 |
+|---|---|
+| [`human-disk-organizer-skills`](https://github.com/GFFER/human-disk-organizer-skills) | 没想好怎么分的人——**非定向**：AI 一层层问你，答案由你给 |
+| `banruo-disk-organizer-skills` | 作者本人的个人版，不公开 |
 
 ---
 
@@ -92,7 +96,7 @@
 
 ### WorkBuddy / Claude Code / 任何支持 skill 的 AI
 
-1. 下载本仓库，把 `skills/` 下你想用的那个文件夹，放进 AI 的 skills 目录
+1. 下载本仓库，把 `skills/本地文件整理专家/` 整个文件夹放进 AI 的 skills 目录
    - WorkBuddy：`~/.workbuddy/skills/`
    - Claude Code：`~/.claude/skills/`
 2. 对 AI 说一句：
@@ -101,11 +105,7 @@
 帮我整理 E 盘，先整文件，照片先不碰。
 ```
 
-或：
-
-```
-我不知道该怎么分类，你一层一层问我。
-```
+还没想好怎么分？用非定向版：https://github.com/GFFER/human-disk-organizer-skills
 
 3. AI 先问几个问题（盘在哪、先整哪块、能不能看图、隐私要不要加密），然后出方案，你点头之后才动文件。
 
@@ -177,10 +177,16 @@ Basement (privacy, split into files / photos / videos — no AI enters) → firs
 
 | Skill | For | Style |
 |---|---|---|
-| [`本地文件整理专家`](skills/本地文件整理专家/SKILL.md) | people who already know how they want things split | **directed**: a complete classification and naming system, starts on request |
-| [`全人类网盘整理`](skills/全人类网盘整理/SKILL.md) | people who have not decided | **non-directed**: the AI asks where to start, presents the plan layer by layer, confirms over a few rounds, then executes |
+| [`本地文件整理专家`](skills/本地文件整理专家/SKILL.md) | people who already know how they want things split | **directed**: a complete classification and naming system; few questions, starts once you confirm the frame |
 
-Both are bilingual (Chinese and English) and share one method; only "who decides the classification" differs. The author's personal edition is not published.
+Bilingual (Chinese and English). **Vision and no-vision are one skill** — the AI asks which mode you want at the start.
+
+**Related editions**
+
+| Repo | For |
+|---|---|
+| [`human-disk-organizer-skills`](https://github.com/GFFER/human-disk-organizer-skills) | people who have not decided — **non-directed**: the AI asks layer by layer, you supply the answers |
+| `banruo-disk-organizer-skills` | the author's personal edition, not public |
 
 ### Quick start
 
