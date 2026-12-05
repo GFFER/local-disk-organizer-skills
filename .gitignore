@@ -1,0 +1,9 @@
+# 个人版 skill 不进仓库
+*Banruo*
+*-个人版*
+
+.DS_Store
+._*
+Thumbs.db
+__pycache__/
+*.tmp
